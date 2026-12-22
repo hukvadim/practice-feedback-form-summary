@@ -1,6 +1,6 @@
 # AGENTS.md — Збирати відгуки після візиту й одразу знати про погані
 
-Завдання DevGuide: https://devguide.com.ua/practice/feedback-form-summary · starter v1.0.0 · категорія: automation
+Завдання DevGuide: https://devguide.com.ua/practice/feedback-form-summary · starter v1.1.0 · категорія: automation
 
 1. Спільні правила DevGuide (робота, перевірка, паспорт рішення, прев'ю, здача) — прочитай на початку,
    перед перевіркою і перед здачею:
@@ -17,4 +17,4 @@
 - `month-summary` → За вибраний місяць правильно обчислюються середня оцінка й кількість; порожній місяць без помилки.
 - `mobile-qr` → QR веде на форму з телефону; перевірити сканування після дозволеного розгортання або локального доступу.
 
-Паспорт: `task.slug` = `feedback-form-summary`, `task.version` = `1.0.0`.
+Паспорт: `task.slug` = `feedback-form-summary`, `task.version` = `1.1.0`.
